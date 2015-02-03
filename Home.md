@@ -12,7 +12,8 @@ Lista de tareas
 ** Signal --> Beacon
 ** case class Location(id: UUID, name: String, description: String, status: String, signals: List[Beacon] = List[Beacon]())
 ** case class Beacon(ssid: String, level: Int)
-*** Hay un pullrequest pendiente con estos cambios y algunos mas.
+
+Hay un pullrequest pendiente con estos cambios y algunos mas.
 
 * Implemnetar Beacon/search
 ** En Spray requiere que sea un Nested Resource
