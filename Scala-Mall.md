@@ -1,0 +1,1 @@
+![Scala Mall](https://github.com/DiegoRam/scalabeacons/blob/master/src/main/resources/data/ScalaMall.jpg)
